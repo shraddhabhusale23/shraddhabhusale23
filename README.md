@@ -1,4 +1,4 @@
-###Welcome to my GitHub! ✨
+Welcome to my GitHub! ✨
 
 I'm Shraddha, a B.Sc. Computer Science undergrad exploring the world of programming and data. I use this space to track my daily coding progress and store my practice programs.
 
